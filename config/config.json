@@ -1,0 +1,18 @@
+{
+  "prefixeGroupesLicence": "LIC-",
+  "paysAutorises": ["FR", "ES", "PT", "IT"],
+  "societes": {
+    "Bureau Nova": "bureaunova.example",
+    "Stock Pro": "stockpro.example"
+  },
+  "groupesCommuns": [
+    "GRP-Tous-Collaborateurs",
+    "GRP-SEC-MFA-Obligatoire",
+    "LIC-M365-BusinessPremium"
+  ],
+  "postes": {
+    "Commercial": ["GRP-Commerciaux", "GRP-App-CRM"],
+    "Logisticien": ["GRP-Logistique", "GRP-App-WMS"],
+    "Comptable": ["GRP-Comptabilite", "GRP-App-ERP-Finance"]
+  }
+}
