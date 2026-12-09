@@ -1,0 +1,27 @@
+name: Tests (simulation)
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+# Le jeton du workflow n'a besoin que de lire le dépôt
+permissions:
+  contents: read
+
+jobs:
+  simulation:
+    name: Simulation (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+      - name: Version de PowerShell
+        shell: pwsh
+        run: $PSVersionTable.PSVersion.ToString()
+      - name: Tests en mode simulation
+        shell: pwsh
+        run: ./tests/Test-Simulation.ps1
