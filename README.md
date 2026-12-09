@@ -126,17 +126,6 @@ Avant cela, adapter `config/config.json` : domaines des sociétés (sur un tenan
 - [x] Mode simulation : vérifié automatiquement à chaque modification par [`tests/Test-Simulation.ps1`](tests/Test-Simulation.ps1), sous Windows et Linux (GitHub Actions)
 - [ ] Mode réel testé sur un tenant de test
 
-## Limites et prochaines étapes
-
-- **Changement de poste** (le « mover » du cycle *joiner / mover / leaver*) : recalculer les groupes à partir du nouveau poste et retirer les anciens droits. C'est là que les droits s'accumulent le plus souvent.
-- **Temporary Access Pass** à la place du mot de passe temporaire, pour que le collaborateur enregistre directement sa MFA.
-- **Appareils** : affectation dans l'inventaire à l'arrivée, effacement via Intune au départ.
-- **Boîte aux lettres** : conversion en boîte partagée ou transfert au manager (Exchange Online), puis retrait de la licence à J+30.
-- **Exécution planifiée** avec une identité d'application et un certificat, plutôt qu'un compte administrateur interactif.
-- **Comptes administrateurs** : Entra exige un rôle plus élevé pour désactiver un compte qui détient un rôle privilégié. Ces départs restent à traiter à la main.
-- **Comptes sans matricule** (créés avant la mise en place du script) : refusés par sécurité, à compléter d'abord.
-- **Tests du mode réel** : une partie des tests pourrait viser un tenant de test dédié, avec une identité d'application à droits limités.
-
 ## Structure
 
 ```
