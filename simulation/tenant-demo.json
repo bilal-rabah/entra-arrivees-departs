@@ -1,0 +1,44 @@
+{
+  "description": "Tenant fictif pour le mode -Simulation. Aucune donnée réelle.",
+  "groups": [
+    { "id": "g-001", "displayName": "GRP-Tous-Collaborateurs",  "groupTypes": [],                     "mailEnabled": false, "securityEnabled": true },
+    { "id": "g-002", "displayName": "GRP-SEC-MFA-Obligatoire",  "groupTypes": [],                     "mailEnabled": false, "securityEnabled": true },
+    { "id": "g-003", "displayName": "LIC-M365-BusinessPremium", "groupTypes": [],                     "mailEnabled": false, "securityEnabled": true },
+    { "id": "g-004", "displayName": "GRP-Commerciaux",          "groupTypes": [],                     "mailEnabled": false, "securityEnabled": true },
+    { "id": "g-005", "displayName": "GRP-App-CRM",              "groupTypes": [],                     "mailEnabled": false, "securityEnabled": true },
+    { "id": "g-006", "displayName": "GRP-Logistique",           "groupTypes": [],                     "mailEnabled": false, "securityEnabled": true },
+    { "id": "g-007", "displayName": "GRP-App-WMS",              "groupTypes": [],                     "mailEnabled": false, "securityEnabled": true },
+    { "id": "g-008", "displayName": "GRP-Comptabilite",         "groupTypes": [],                     "mailEnabled": false, "securityEnabled": true },
+    { "id": "g-009", "displayName": "GRP-App-ERP-Finance",      "groupTypes": [],                     "mailEnabled": false, "securityEnabled": true },
+    { "id": "g-010", "displayName": "DYN-Tous-France",          "groupTypes": ["DynamicMembership"],  "mailEnabled": false, "securityEnabled": true },
+    { "id": "g-011", "displayName": "Liste-Commerciaux-Nord",   "groupTypes": [],                     "mailEnabled": true,  "securityEnabled": false },
+    { "id": "g-012", "displayName": "Equipe-Ventes-Nord",       "groupTypes": ["Unified"],            "mailEnabled": true,  "securityEnabled": false }
+  ],
+  "users": [
+    {
+      "id": "u-001", "userPrincipalName": "sophie.leroy@bureaunova.example", "displayName": "Sophie Leroy",
+      "employeeId": "M00412", "accountEnabled": true,
+      "memberOf": ["g-001", "g-002", "g-003", "g-004", "g-005", "g-010", "g-011", "g-012"]
+    },
+    {
+      "id": "u-002", "userPrincipalName": "thomas.martin@stockpro.example", "displayName": "Thomas Martin",
+      "employeeId": "M00388", "accountEnabled": true,
+      "memberOf": ["g-001", "g-002", "g-003", "g-006", "g-007", "g-010"]
+    },
+    {
+      "id": "u-003", "userPrincipalName": "lucas.bernard@stockpro.example", "displayName": "Lucas Bernard",
+      "employeeId": "M00501", "accountEnabled": true,
+      "memberOf": ["g-001", "g-002", "g-003", "g-006", "g-007"]
+    },
+    {
+      "id": "u-004", "userPrincipalName": "ines.moreau@bureaunova.example", "displayName": "Inès Moreau",
+      "employeeId": "M00290", "accountEnabled": false,
+      "memberOf": ["g-003"]
+    },
+    {
+      "id": "u-005", "userPrincipalName": "julien.petit@stockpro.example", "displayName": "Julien Petit",
+      "employeeId": "M00480", "accountEnabled": true,
+      "memberOf": ["g-001", "g-006"]
+    }
+  ]
+}
