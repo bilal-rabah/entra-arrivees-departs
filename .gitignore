@@ -1,0 +1,3 @@
+# Journaux générés par les scripts : ils peuvent contenir des noms réels
+journaux/*
+!journaux/.gitkeep
